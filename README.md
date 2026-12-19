@@ -81,6 +81,9 @@ __pycache__/
 ├── datasets/                             # Created by create_data.py (not uploaded)
 └── README.md
 ```
+## Testing
+
+I tested the recogniser with my own face and with a photo on a phone of a person who was not in the dataset. It showed my name for my face, because I had created a dataset folder under my name, and it labelled the face in the phone photo "Unknown".
 
 ## Limitations
 
